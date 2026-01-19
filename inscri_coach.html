@@ -1,0 +1,10 @@
+<?php
+session_start(); // Toujours démarrer la session en haut
+
+if (isset($_SESSION['nom_coach'])) {
+    $nom_coach = htmlspecialchars($_SESSION['nom_coach']); // Protéger contre les injections
+    echo "<h1>Bienvenue Coach $nom_coach !</h1>";
+} else {
+    echo "<h1>Bienvenue sur votre espace Coach</h1>";
+}
+?>

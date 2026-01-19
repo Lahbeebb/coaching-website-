@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVELUP</title>
+        <link rel="stylesheet" href="css/styles.css" />
+</head>
+ 
+    <body>
+    <header>
+
+      <nav>
+        <div class="nav__header">
+          <div class="nav__logo">
+            <a href="index.html">
+              <img src="assets/logo-white.png" alt="logo" class="logo-white" />
+              <img src="assets/logo-dark.png" alt="logo" class="logo-dark" />
+            </a>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html">About</a></li>
+          <li><a href="index.html">Services</a></li>
+          <li><a href="index.html">Classes</a></li>
+          <li><a href="index.html">coach</a></li>
+          <li><a href="contact.html">Join Now</a></li>
+        </ul>
+        <div class="nav__btns">
+        </div>
+          
+          <button class="btnn"><a href="contact.html">Join Now</a></button>
+
+          </div></nav>
+                  </header>
+                   <style>
+        
+        #coach-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .coach {
+            position: relative;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 200px;
+            cursor: pointer;
+            overflow: hidden;
+        }
+        .coach img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s ease-in-out;
+        }
+        .coach-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+            border-radius: 0 0 10px 10px;
+        }
+        .coach:hover .coach-info {
+            opacity: 1;
+        }
+        .pagination {
+            margin-top: 20px;
+        }
+         .btnnn {
+            background-color: black;
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            color: pink;
+            border-radius: 5px;
+        }
+
+   
+    </style>
+<main>
+<center>
+    <h2>Liste des Coachs</h2>
+    
+    <div id="coach-container"></div>
+        <!-- Coachs chargés dynamiquement -->
+    </div>
+</center>
+
+    <!-- Fenêtre modale pour afficher les infos -->
+    <div id="modal" class="modal" >
+        <h3 id="modal-name"></h3>
+        <p id="modal-email"></p>
+        <p id="modal-phone"></p>
+        <p id="modal-cv"></p>
+        <p id="modal-specialite"></p>
+       
+    </div>
+
+    <!-- Boutons de navigation -->
+    <div class="pagination">
+        <center>
+        <button class="btnnn" id="prev" onclick="prevPage()" disabled>&#10094; Précédent</button>
+        <button class="btnnn" id="next" onclick="nextPage()">Suivant &#10095;</button>
+    </center>
+    </div>
+</main>
+      <style>
+h5 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 4px;
+    padding: 20px;
+    margin: 30px 0;
+    background: linear-gradient(45deg, #4A90E2, #50E3C2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.2);
+    
+    /* Rotation et animation */
+    transform: rotate(-10deg);
+    animation: rotateAnimation 4s ease-in-out infinite;
+}
+
+/* Animation de rotation */
+@keyframes rotateAnimation {
+    0% {
+        transform: rotate(-10deg);
+    }
+    50% {
+        transform: rotate(10deg);
+    }
+    100% {
+        transform: rotate(-10deg);
+    }
+}
+
+
+    </style>
+
+    <section class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <a href="#" class="footer__logo">
+            <img src="assets/logo-white.png" alt="logo" />
+          </a>
+          <ul class="footer__links">
+            <li>
+              <a href="#">
+                <span><i class="ri-phone-line"></i></span> 90158389
+              </a>
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/DxeriU2veVNAfWQG7">
+                <span><i class="ri-map-pin-line"></i></span> tunisie
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-mail-line"></i></span> lcs2@gmail.com
+              </a>
+            </li>
+          </ul><br><br>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="#go">Classes</a></li>
+          <li><a href="coach.html">coach</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>DON'T STOP TILL YOUR SUCCESS!  <h5>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2024 Web Design Mastery. All rights reserved.
+      </div>
+    </section>
+
+    
+  
+
+
+    <script>
+
+
+        //listes des coachs
+
+        
+        const coaches = [
+                {  name: "Coach 1", img: "images/coach1.jpg ", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                { name: "Coach 2", img: "images/coach2.jpg", email: "coach2@email.com", phone: "+33 6 12 34 56 02", cv: "Certifié en fitness", specialite: "Fitness" },
+                { name: "Coach 3", img: "images/coach3.jpg", email: "coach3@email.com", phone: "+33 6 12 34 56 03", cv: "Coach professionnel", specialite: "Cardio" },
+                { name: "Coach 4", img: "images/coach4.jpg", email: "coach4@email.com", phone: "+33 6 12 34 56 04", cv: "Expert en CrossFit", specialite: "CrossFit" },
+                { name: "Coach 5", img: "images/coach5.jpg", email: "coach5@email.com", phone: "+33 6 12 34 56 05", cv: "Spécialiste en Yoga", specialite: "Yoga" },
+                { name: "Coach 6", img: "images/coach6.jpg", email: "coach6@email.com", phone: "+33 6 12 34 56 06", cv: "Diplômé en sport", specialite: "Musculation" },
+                { name: "Coach 7", img: "images/coach7.jpg", email: "coach7@email.com", phone: "+33 6 12 34 56 07", cv: "Certifié en fitness", specialite: "Fitness" },
+                { name: "Coach 8", img: "images/coach8.jpg", email: "coach8@email.com", phone: "+33 6 12 34 56 08", cv: "Coach professionnel", specialite: "Cardio" },
+                { name: "Coach 9", img: "images/coach9.jpg", email: "coach9@email.com", phone: "+33 6 12 34 56 09", cv: "Expert en CrossFit", specialite: "CrossFit" },
+                { name: "Coach 10", img: "images/coach10.jpg", email: "coach10@email.com", phone: "+33 6 12 34 56 10", cv: "Spécialiste en Yoga", specialite: "Yoga" },
+                 { name: "Coach 11", img: "images/coach11.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                  { name: "Coach 12", img: "images/coach12.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                { name: "Coach 13", img: "images/coach13.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                { name: "Coach 14", img: "images/coach14.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+             { name: "Coach 15", img: "images/coach15.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                      { name: "Coach 16", img: "images/coach16.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                       { name: "Coach 17", img: "images/coach17.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                        { name: "Coach 18", img: "images/coach18.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                         { name: "Coach 19", img: "images/coach19.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+                          { name: "Coach 20", img: "images/coach20.jpg", email: "coach1@email.com", phone: "+33 6 12 34 56 01", cv: "Diplômé en sport", specialite: "Musculation" },
+        ];
+
+      
+
+        // Définir la page actuelle sur 0 (première page)
+let currentPage = 0;
+
+// Définir le nombre d'éléments (coachs) à afficher par page
+const itemsPerPage = 4;
+
+// Fonction pour rediriger vers la page de détails du coach en passant son index dans l'URL
+function goToCoachDetails(index) {
+    window.location.href = `coach-details.html?coach=${index}`;
+}
+
+// Fonction pour afficher les coachs selon la page actuelle
+function displayCoaches() {
+    const coachContainer = document.getElementById("coach-container"); // Récupérer le conteneur des coachs
+    coachContainer.innerHTML = ""; // Vider le conteneur avant de recharger
+
+    // Calculer l'index de début et de fin pour l'affichage des coachs
+    const start = currentPage * itemsPerPage;
+    const end = start + itemsPerPage;
+
+    // Sélectionner seulement les coachs de la page actuelle
+    const pageCoaches = coaches.slice(start, end);
+
+    // Pour chaque coach à afficher
+    pageCoaches.forEach((coach, index) => {
+        const coachDiv = document.createElement("div"); // Créer un div pour le coach
+        coachDiv.className = "coach"; // Ajouter une classe CSS
+        coachDiv.innerHTML = `
+            <img src="${coach.img}" alt="${coach.name}" onclick="goToCoachDetails(${start + index})">
+            <div class="coach-info">
+                <p><strong>${coach.name}</strong></p>
+                <p>${coach.specialite}</p>
+            </div>
+        `; // Remplir le div avec l'image et les informations du coach
+
+        coachContainer.appendChild(coachDiv); // Ajouter le div dans le conteneur
+    });
+
+    // Désactiver le bouton "précédent" si on est sur la première page
+    document.getElementById("prev").disabled = currentPage === 0;
+
+    // Désactiver le bouton "suivant" si on est sur la dernière page
+    document.getElementById("next").disabled = end >= coaches.length;
+}
+
+// Fonction pour aller à la page suivante
+function nextPage() {
+    currentPage++;
+    displayCoaches();
+}
+
+// Fonction pour revenir à la page précédente
+function prevPage() {
+    currentPage--;
+    displayCoaches();
+}
+
+// Afficher les coachs au chargement de la page
+displayCoaches();
+    </script>
+<div class="menu-icon" id="menu-icon">&#8942;</div>
+  <div class="menu-dropdown" id="menu-dropdown">
+    <button><a href="index.html">Acceuil</a></button>
+     <button><a href="reclamation.html">Réclamation</a></button>
+            <button><a href="contact.html">Join Now</a></button>
+            <button><a href="coach.html">Coach</a></button>
+            <button><a href="plus.html">Regarder Maintenant !</a></button>
+          </div>
+  </div>
+      <style>
+  .menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+  }
+
+  .menu-dropdown {
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background: #f9f9f9; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 25px;
+    width: 270px;
+  }
+
+  .menu-dropdown button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    background: linear-gradient(135deg, #cfe9e5, #a7d7c5); 
+    color: #2c3e50;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  }
+
+  .menu-dropdown button:hover {
+    background: linear-gradient(135deg, #b7dedc, #89c9b8);
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(167, 215, 197, 0.5);
+  }
+
+  .menu-dropdown button a {
+    text-decoration: none;
+    color: #2c3e50;
+    display: block;
+  }
+</style>
+
+     <script>
+      document.getElementById("menu-icon").addEventListener("click", function () {
+        var menu = document.getElementById("menu-dropdown");
+        menu.style.display = menu.style.display === "block" ? "none" : "block";
+      });
+    </script>
+
+</body>
+</html>

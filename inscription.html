@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVELUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background">
+        <div class="container">
+
+            <h1>Inscription terminée avec succès <br> Bienvenu coach</h1>
+            
+            
+
+            <!-- Boutons -->
+            <div class="buttons">
+                <a href="index.html" class="btn">Home</a>
+                <a href="coach.html" class="btn">Coach</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+<style type="text/css">
+/* Styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+    position: relative;
+    overflow: hidden; /* Empêche le texte de sortir de la fenêtre */
+}
+
+/* Arrière-plan avec "LEVELUP" en animation */
+body::before {
+    content: "LEVELUP";
+    font-size: 200px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.1); /* Couleur grise claire */
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    animation: scrollLeft 10s linear infinite; /* Animation de droite à gauche */
+    z-index: -1;
+}
+
+/* Définition de l'animation */
+@keyframes scrollLeft {
+    0% {
+        left: 100%; /* Commence à droite de l'écran */
+    }
+    100% {
+        left: -100%; /* Se déplace complètement à gauche */
+    }
+}
+
+/* Conteneur principal */
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8); /* Fond blanc semi-transparent */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+
+
+/* Titre */
+h1 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* Texte de bienvenue */
+p {
+    font-size: 18px;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+
+/* Boutons */
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.btn {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+</style>
+<div class="menu-icon" id="menu-icon">&#8942;</div>
+  <div class="menu-dropdown" id="menu-dropdown">
+    <button><a href="index.html">Acceuil</a></button>
+     <button><a href="reclamation.html">Réclamation</a></button>
+            <button><a href="contact.html">Join Now</a></button>
+            <button><a href="coach.html">Coach</a></button>
+            <button><a href="plus.html">Regarder Maintenant !</a></button>
+          </div>
+  </div>
+   <style>
+  .menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+  }
+
+  .menu-dropdown {
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background: #d6d6f5; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 25px;
+    width: 270px;
+  }
+
+  .menu-dropdown button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    background-color: #f1f1f9; 
+    color: #4b0082; 
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  }
+
+  .menu-dropdown button:hover {
+    background-color: #e2e2f2;
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(155, 89, 182, 0.3);
+  }
+
+  .menu-dropdown button a {
+    text-decoration: none;
+    color: #4b0082;
+    display: block;
+  }
+</style>
+
+     <script>
+      document.getElementById("menu-icon").addEventListener("click", function () {
+        var menu = document.getElementById("menu-dropdown");
+        menu.style.display = menu.style.display === "block" ? "none" : "block";
+      });
+    </script>
+</html>
